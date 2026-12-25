@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA HUB</title>
+
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#6366f1">
+</head>
+</head>
+<body>
+
+<header>
+    <h1>🚀 NOVA HUB</h1>
+    <button onclick="toggleMode()">🌙</button>
+</header>
+
+<section class="welcome">
+    <h2>Welcome to NOVA HUB</h2>
+    <p>Your All-in-One Digital World</p>
+</section>
+
+<main class="container">
+
+    <div class="card" onclick="openApp('Calculator')">
+        <span>🧮</span>
+        <h3>Calculator</h3>
+        <p>Smart Calculator</p>
+    </div>
+
+    <div class="card" onclick="openApp('Notes')">
+        <span>📝</span>
+        <h3>Notes</h3>
+        <p>Write Your Ideas</p>
+    </div>
+
+    <div class="card" onclick="openApp('Games')">
+        <span>🎮</span>
+        <h3>Games</h3>
+        <p>Gaming Zone</p>
+    </div>
+
+    <div class="card" onclick="openApp('Settings')">
+        <span>⚙️</span>
+        <h3>Settings</h3>
+        <p>Customize Software</p>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 NOVA HUB | Made with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+        .then(() => console.log("NOVA HUB Ready!"))
+        .catch(error => console.log(error));
+    });
+}
+</script>
+</body>
+</html>
